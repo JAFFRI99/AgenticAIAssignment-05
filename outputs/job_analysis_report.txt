@@ -1,0 +1,1 @@
+Job Analysis Report\n===================\n\nSkills/keywords found in job posters:\n- python\n- machine learning\n- git\n- api\n

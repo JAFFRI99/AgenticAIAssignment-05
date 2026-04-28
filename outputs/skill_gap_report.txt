@@ -1,0 +1,1 @@
+Skill Gap Report\n================\n\nMatch Score: 75.0%\n\nMatched Skills:\n- python\n- machine learning\n- git\n\nMissing Skills:\n- api\n
